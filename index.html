@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Merger</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="merger-card">
+            <div class="header">
+                <div class="icon">
+                    <i class="fas fa-file-pdf"></i>
+                </div>
+                <h1>PDF Merger</h1>
+                <p>Merge multiple PDF files into one document</p>
+            </div>
+
+            <div class="drop-zone" id="dropZone">
+                <div class="drop-content">
+                    <div class="upload-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <p>Drag & drop PDF files here or</p>
+                    <button class="browse-btn" id="browseBtn">Browse Files</button>
+                    <input type="file" id="fileInput" accept=".pdf" multiple style="display: none;">
+                </div>
+            </div>
+
+            <div class="file-list" id="fileList">
+                <!-- PDF files will be displayed here -->
+            </div>
+
+            <button class="merge-btn" id="mergeBtn" disabled>
+                <i class="fas fa-compress-arrows-alt"></i>
+                Merge PDFs
+            </button>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
